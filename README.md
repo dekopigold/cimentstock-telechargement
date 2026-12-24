@@ -49,7 +49,7 @@ Téléchargez la nouvelle version et relancez `installer.ps1`. Vos données sont
 | Pro | 12 000 FCFA | 120 000 FCFA | Avec un ou deux vendeurs. Graphiques, installation chez vous et formation comprises |
 | Complet | 18 000 FCFA | 180 000 FCFA | Tout Pro, les trois modules et une visite chaque trimestre |
 
-Les prix sont par ordinateur. Avec la formule Pro, un module coûte 8 000 FCFA, une seule fois.
+Seul le PC principal a besoin d'une licence : les autres postes du magasin s'y connectent sans rien payer de plus. Avec la formule Pro, un module coûte 8 000 FCFA, une seule fois.
 
 Pour continuer après 30 jours, ouvrez le menu Licence, copiez le code de l'ordinateur et envoyez-le sur WhatsApp. Vous recevez une clé à coller dans le même menu.
 
